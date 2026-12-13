@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>..\planet-evo-dump\DummyDll\Il2CppDummyDll.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Private.CoreLib">
+      <HintPath>..\..\..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.16\System.Private.CoreLib.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\planet-evo-dump\DummyDll\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.VideoModule.dll</HintPath>
+    </Reference>
+    <Reference Include="OSA.Core">
+      <HintPath>..\planet-evo-dump\DummyDll\OSA.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="MeshBakerCore">
+      <HintPath>..\planet-evo-dump\DummyDll\MeshBakerCore.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>..\planet-evo-dump\DummyDll\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="MaxSdk.Scripts">
+      <HintPath>..\planet-evo-dump\DummyDll\MaxSdk.Scripts.dll</HintPath>
+    </Reference>
+    <Reference Include="Whinarn.UnityMeshSimplifier.Runtime">
+      <HintPath>..\planet-evo-dump\DummyDll\Whinarn.UnityMeshSimplifier.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\planet-evo-dump\DummyDll\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="SimpleScrollSnap">
+      <HintPath>..\planet-evo-dump\DummyDll\SimpleScrollSnap.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\planet-evo-dump\DummyDll\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="ACTk.Runtime">
+      <HintPath>..\planet-evo-dump\DummyDll\ACTk.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="TextMeshProEffect">
+      <HintPath>..\planet-evo-dump\DummyDll\TextMeshProEffect.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Usercentrics">
+      <HintPath>..\planet-evo-dump\DummyDll\Unity.Usercentrics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Notifications.Android">
+      <HintPath>..\planet-evo-dump\DummyDll\Unity.Notifications.Android.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Play.Review">
+      <HintPath>..\planet-evo-dump\DummyDll\Google.Play.Review.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Play.Common">
+      <HintPath>..\planet-evo-dump\DummyDll\Google.Play.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Purchasing">
+      <HintPath>..\planet-evo-dump\DummyDll\Unity.Purchasing.dll</HintPath>
+    </Reference>
+    <Reference Include="Firebase.App">
+      <HintPath>..\planet-evo-dump\DummyDll\Firebase.App.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>..\planet-evo-dump\DummyDll\Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\planet-evo-dump\DummyDll\Assembly-CSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
